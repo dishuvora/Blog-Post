@@ -1,0 +1,83 @@
+h1{
+  font-weight: bold;
+  margin-left: 20px;
+
+}
+
+  
+.card-container{
+      background-color: #f7f5f4;
+      display: flex;
+      flex-direction: column;
+     align-items: center;
+      padding: 20px;
+      width: 300px;
+      margin: 0 70px;
+      border-radius: 20px;
+       box-shadow: 10px 5px 50px -11px  #31302f;
+       margin-top: 30px;
+    
+}
+
+.card-container h1{
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+
+}
+.card-container p{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     margin-bottom: 10px;
+ 
+ }
+ .delete{
+  background-color:rgb(158, 8, 8);
+  border-radius: 5px;
+  padding: 4px 8px;
+  border: 1px solid rgb(158, 8, 8);
+  color: aliceblue;
+  display: flex;
+  margin-top: 25px;
+  cursor: pointer;
+}
+.edit{
+  background-color: rgb(5, 65, 15);
+  border-radius: 5px;
+  padding: 4px 8px;
+  border: 1px solid rgb(5, 65, 15);
+  color: aliceblue;
+  display: flex;
+  margin-top: 25px;
+  font-weight: bold;
+  cursor: pointer;
+
+ }   
+ .btn-con{
+      display: flex;
+      width: 50%;
+      justify-content: space-around;
+
+ } 
+ .card-container img{
+  width: 100%;      
+  height: 150px;
+  object-fit: cover;
+}
+
+.scroll-top-icon {
+  color:white;
+  font-size: 45px;
+  cursor: pointer;
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background:rgb(226, 12, 48);
+  padding: 10px;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.scroll-top-icon:hover {
+  background: rgb(180, 10, 38);
+  transform: translateY(-6px) scale(1.1);
+}
+

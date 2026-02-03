@@ -1,0 +1,66 @@
+.navbar-main{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+   /*  background-color: rgb(3, 3, 82); */
+    color: aliceblue;
+    height: 80px;
+    padding: 0 35px;
+}
+.nav-dark{
+    background-color: black;
+    cursor: pointer;
+}
+
+.nav-light{
+    background-color:  rgb(3, 3, 82);
+    cursor: pointer;
+}
+.logo{
+    color: aliceblue;
+    font-weight: bold;
+    font-size: 30px;
+
+}
+
+.menu{
+    display: flex;
+    font-size: 20px;
+}
+
+ul{
+    display: flex;
+}
+
+li{
+    list-style-type:none;
+    margin: 0 14px;
+}
+.mode{
+    display: flex;
+    align-items: center;   
+    gap: 2px;            
+}
+.font{
+    color: aliceblue;
+    text-decoration: none;
+}
+.Active_link{
+    color: aliceblue;
+    border-bottom: 2px solid white;
+    font-weight: bold;
+    text-decoration: none;
+}
+.role-shape {
+    width: 30px;
+    height: 30px;
+    background: white;
+    color: #000;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-left: 8px;
+  }

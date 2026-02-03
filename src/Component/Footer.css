@@ -1,0 +1,25 @@
+.footer{
+    /* background-color: rgb(3, 3, 82); */
+   /*  color: white; */
+    font-size: 20px;
+   /*  margin-top: 50px; */
+}
+.footer p{
+    text-align: center;
+    text-align: center;
+    padding:23px;
+}
+.footer b{
+    color:rgb(250, 10, 58);
+    }
+.foot-dark{
+    background-color: black;
+    cursor: pointer;
+    color: white;
+    }
+    
+.foot-light{
+    background-color:  rgb(3, 3, 82);
+    cursor: pointer;
+    color: white;
+    }

@@ -1,0 +1,63 @@
+.modal-backdrop{
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+
+.modal{
+    background: #ffffff;
+    width: 420px;
+    padding: 28px 24px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+.modal h2{
+    margin-bottom: 10px;
+    font-size: 22px;
+    color: #222;
+}
+
+.modal p{
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+.modal-actions{
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+.modal-actions button{
+    padding: 10px 18px;
+    font-size: 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-cancel{
+    background: #e0e0e0;
+    color: #333;
+}
+
+.btn-cancel:hover{
+    background: #cfcfcf;
+}
+
+.btn-delete{
+    background: #e53935;
+    color: #fff;
+}
+
+.btn-delete:hover{
+    background: #c62828;
+}
+

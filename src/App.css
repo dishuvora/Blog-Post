@@ -1,0 +1,22 @@
+.card-display{
+    display: flex;
+    flex-wrap: wrap;
+}
+h1{
+    text-align: center;
+}
+
+/* ===== Light / Dark Theme ===== */
+
+.light {
+    background-color: #f9f9f9;
+    color: #000;
+  }
+  
+  .dark {
+    background-color:black;
+    color: #fff;
+  }
+  
+  
+  
